@@ -35,20 +35,18 @@ Users provide household water usage details for activities such as showering, di
 ## Project Structure
 
 Smart-Home-Water-Conservation/
-│
-├── data/
-├── images/
-├── outputs/
-│   ├── weekly_water_usage.csv
-│   └── weekly_water_usage.png
-│
-├── src/
-│   └── household_water_usage_analytics.py
-│
-├── README.md
-├── requirements.txt
-├── .gitignore
-└── LICENSE
+data/
+images/
+outputs/
+   ── weekly_water_usage.csv
+   ── weekly_water_usage.png
+
+src/
+   ── household_water_usage_analytics.py
+README.md
+requirements.txt
+.gitignore
+LICENSE
 
 ## Analytical Insights Generated
 
@@ -89,7 +87,6 @@ python household_water_usage_analytics.py
 5. Enter the required household usage values.
 6. View the generated analysis and graphs.
 
----
 
 ## Skills Demonstrated
 
