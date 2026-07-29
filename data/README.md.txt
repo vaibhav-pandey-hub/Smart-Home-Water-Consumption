@@ -1,0 +1,1 @@
+This project currently accepts interactive user input. The data folder is reserved for future enhancements such as CSV- or Excel-based household water consumption datasets.
