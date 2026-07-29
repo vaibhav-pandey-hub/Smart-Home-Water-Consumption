@@ -33,20 +33,15 @@ Users provide household water usage details for activities such as showering, di
 * Matplotlib
 
 ## Project Structure
-
-Smart-Home-Water-Conservation/
-data/
-images/
-outputs/
-   ── weekly_water_usage.csv
-   ── weekly_water_usage.png
-
-src/
-   ── household_water_usage_analytics.py
-README.md
-requirements.txt
-.gitignore
-LICENSE
+* Smart-Home-Water-Conservation
+* data
+* images
+* outputs ( weekly_water_usage.csv , weekly_water_usage.png )
+* src ( household_water_usage_analytics.py )
+* README.md 
+* requirements.txt 
+* .gitignore
+* LICENSE
 
 ## Analytical Insights Generated
 
